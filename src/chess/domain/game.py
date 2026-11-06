@@ -38,8 +38,6 @@ class Game:
 
     def end_game(self):
         # TODO
-        # Stop game loop
-        # print and log game finished
         pass
 
     @property
