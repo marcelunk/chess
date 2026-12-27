@@ -3,7 +3,7 @@ import re
 from chess.application.errors.application_errors import GameRequiredError, InvalidInputError
 from chess.domain.color import Color
 from chess.domain.game import Game
-from chess.domain.piece import PieceFactory
+from chess.domain.piece_factory import PieceFactory
 from chess.domain.square import Square
 
 class GameService:
