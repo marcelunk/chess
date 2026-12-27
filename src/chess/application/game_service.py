@@ -3,6 +3,7 @@ import re
 from chess.application.errors.application_errors import GameRequiredError, InvalidInputError
 from chess.domain.color import Color
 from chess.domain.game import Game
+from chess.domain.piece import PieceFactory
 from chess.domain.square import Square
 
 class GameService:
@@ -23,6 +24,10 @@ class GameService:
         source = input[0:2]
         target = input[2:4]
         game.make_move(Square.from_string(source), Square.from_string(target))
+
+    def promote_pawn(self, input_square: str, input_promotion: str) -> None:
+        PieceFactory.create_piece()
+        pass
 
     def undo(self) -> None:
         # TODO

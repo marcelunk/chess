@@ -9,7 +9,7 @@ class CLI:
     def __init__(self, service: GameService):
         self._service = service
         self._legal_move_format = re.compile('^(\\w\\d){2}$')
-        self._legal_commands = {'quit', 'help', 'undo', 'redo'}
+        self._legal_commands = {'quit', 'help', 'undo', 'redo', 'whosturn'}
 
     def run(self):
         self._service.new_game()
